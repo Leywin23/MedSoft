@@ -1,0 +1,73 @@
+﻿using MedSoftware.Common;
+using MedSoftware.IServices;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace MedSoftware.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class PatientController : ControllerBase
+    {
+        private readonly IPatientService _patientService;
+        public PatientController(IPatientService patientService)
+        {
+            _patientService = patientService;
+        }
+
+        [HttpGet]
+        public IActionResult GetAll()
+        {
+            var result = _patientService.GetAll();
+
+            if (!result.IsSuccess)
+                return StatusCode(result.StatusCode, result.Error);
+
+            return Ok(result.Value);
+        }
+
+        [HttpGet("{id}")]
+        public IActionResult GetPatient(Guid id)
+        {
+            var result = _patientService.GetPatient(id);
+
+            if (!result.IsSuccess)
+                return StatusCode(result.StatusCode, result.Error);
+
+            return Ok(result.Value);
+        }
+
+        [HttpPost]
+        public IActionResult CreatePatient([FromBody] Dtos.PatientDtos.CreatePatientDto dto)
+        {
+            var result = _patientService.CreatePatient(dto);
+
+            if (!result.IsSuccess)
+                return StatusCode(result.StatusCode, result.Error);
+
+            return CreatedAtAction(nameof(GetPatient), new { id = result.Value!.Id }, result.Value);
+        }
+
+        [HttpDelete("{id}")]
+        public IActionResult DeletePatient(Guid id)
+        {
+            var result = _patientService.DeletePatient(id);
+
+            if (!result.IsSuccess)
+                return StatusCode(result.StatusCode, result.Error);
+
+            return NoContent();
+        }
+
+        [HttpPut("{id}")]
+        public IActionResult UpdatePatient(Guid id, [FromBody] Dtos.PatientDtos.UpdatePatientDto dto)
+        {
+            var result = _patientService.UpdatePatient(id, dto);
+
+            if (!result.IsSuccess)
+                return StatusCode(result.StatusCode, result.Error);
+
+            return Ok(result.Value);
+        }
+    }
+}

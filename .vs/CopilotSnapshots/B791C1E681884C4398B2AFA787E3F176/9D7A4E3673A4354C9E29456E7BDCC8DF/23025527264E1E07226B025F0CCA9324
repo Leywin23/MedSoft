@@ -1,0 +1,111 @@
+﻿using MedSoftware.Common;
+using MedSoftware.Data;
+using MedSoftware.Dtos.AppointmentDtos;
+using MedSoftware.Factories;
+using MedSoftware.IRepositories;
+using MedSoftware.Models;
+using Microsoft.EntityFrameworkCore;
+
+namespace MedSoftware.Repositories
+{
+    public class AppointmentRepository : IAppointmentRepository
+    {
+        private readonly MedSoftwareDbContext _context;
+
+        public AppointmentRepository(MedSoftwareDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<IEnumerable<Appointment>> GetAllAsync()
+        {
+            var appointments = await _context.Appointments.ToListAsync();
+
+            foreach (var appointment in appointments)
+            {
+                var statusString = _context.Entry(appointment).Property<string>("StatusString").CurrentValue;
+                appointment.Status = AppointmentStatusFactory.CreateAppointmentStatus(statusString ?? "Scheduled");
+            }
+
+            return appointments;
+        }
+
+        public async Task<Appointment?> GetAppointmentAsync(Guid id)
+        {
+            var appointment = await _context.Appointments.FindAsync(id);
+
+            if (appointment != null)
+            {
+                var statusString = _context.Entry(appointment).Property<string>("StatusString").CurrentValue;
+                appointment.Status = AppointmentStatusFactory.CreateAppointmentStatus(statusString ?? "Scheduled");
+            }
+
+            return appointment;
+        }
+
+        public async Task<Appointment> CreateAppointmentAsync(Appointment appointment)
+        {
+            _context.Appointments.Add(appointment);
+            await RetryHelper.RetryAsync(
+                action: () => _context.SaveChangesAsync(),
+                maxRetries: 3,
+                delay: TimeSpan.FromMilliseconds(200),
+                shouldRetry: ex => ex is DbUpdateException || ex is TimeoutException);
+            return appointment;
+        }
+
+        public async Task<Appointment?> UpdateAppointmentAsync(Guid id, UpdateAppointmentDto dto)
+        {
+            var appointment = await GetAppointmentAsync(id);
+            if (appointment == null)
+                return null;
+
+            if (dto.Date != null)
+                appointment.Date = dto.Date.Value;
+
+            if (dto.PractitionerName != null)
+                appointment.PractitionerName = dto.PractitionerName;
+
+            if (dto.Status != null)
+                appointment.Status = dto.Status;
+
+            if (dto.Notes != null)
+                appointment.Notes = dto.Notes;
+
+            if (dto.IsUrgent.HasValue)
+                appointment.IsUrgent = dto.IsUrgent.Value;
+
+            if (dto.RoomNumber != null)
+                appointment.RoomNumber = dto.RoomNumber;
+
+            if (dto.OnlineLink != null)
+                appointment.OnlineLink = dto.OnlineLink;
+
+            if (dto.IsOnline.HasValue)
+                appointment.IsOnline = dto.IsOnline.Value;
+
+            await RetryHelper.RetryAsync(
+                action: () => _context.SaveChangesAsync(),
+                maxRetries: 3,
+                delay: TimeSpan.FromMilliseconds(200),
+                shouldRetry: ex => ex is DbUpdateException || ex is TimeoutException);
+
+            return appointment;
+        }
+
+        public async Task DeleteAppointmentAsync(Guid id)
+        {
+            var appointment = await _context.Appointments.FindAsync(id);
+            if (appointment == null)
+                return;
+
+            _context.Appointments.Remove(appointment);
+
+            await RetryHelper.RetryAsync(
+                action: () => _context.SaveChangesAsync(),
+                maxRetries: 3,
+                delay: TimeSpan.FromMilliseconds(200),
+                shouldRetry: ex => ex is DbUpdateException || ex is TimeoutException);
+        }
+    }
+}

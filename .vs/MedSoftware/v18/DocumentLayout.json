@@ -1,0 +1,1012 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\projections\\payments\\patientpaymentsprojectionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\projections\\payments\\patientpaymentsprojectionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\projections\\payments\\patientpaymentsprojection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\projections\\payments\\patientpaymentsprojection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\projections\\payments\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\projections\\payments\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\iservices\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\iservices\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\context\\paymentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\context\\paymentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\projections\\payments\\patientpaymentsprojectionkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\projections\\payments\\patientpaymentsprojectionkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\common\\retryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\common\\retryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\pipelines\\appointments\\patientexistsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\pipelines\\appointments\\patientexistsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\pipelines\\appointments\\appointmentcreatepipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\pipelines\\appointments\\appointmentcreatepipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\pipelines\\appointments\\slotconflictfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\pipelines\\appointments\\slotconflictfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\pipelines\\appointments\\appointmentcreatepipelinecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\pipelines\\appointments\\appointmentcreatepipelinecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\pipelines\\appointments\\dateinfuturefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\pipelines\\appointments\\dateinfuturefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\pipelines\\appointments\\iappointmentcreatefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\pipelines\\appointments\\iappointmentcreatefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\extension\\sevicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\extension\\sevicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\strategies\\blikpaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\strategies\\blikpaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\strategies\\cardpaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\strategies\\cardpaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dsls\\dslprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dsls\\dslprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dsls\\appointmentcreatecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dsls\\appointmentcreatecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\appointmentdtos\\createappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\appointmentdtos\\createappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\migrations\\20260412193444_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\migrations\\20260412193444_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\mappers\\paymentmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\mappers\\paymentmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\data\\medsoftwaredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\data\\medsoftwaredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\irepositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\irepositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\paymentdtos\\processpaymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\paymentdtos\\processpaymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\paymentdtos\\paymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\paymentdtos\\paymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\paymentdtos\\paymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\paymentdtos\\paymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\strategies\\cashpaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\strategies\\cashpaymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\strategies\\paymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\strategies\\paymentstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\statuses\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\statuses\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\factories\\patientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\factories\\patientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\irepositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\irepositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\mappers\\patientmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\mappers\\patientmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\iservices\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\iservices\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\iservices\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\iservices\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\irepositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\irepositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\mappers\\appointmentmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\mappers\\appointmentmappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\appointmentdtos\\appointmentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\appointmentdtos\\appointmentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\appointmentdtos\\updateappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\appointmentdtos\\updateappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\medsoftware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\medsoftware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\factories\\appointmentstatusfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\factories\\appointmentstatusfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\factories\\patientstatusfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\factories\\patientstatusfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\patientdtos\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\patientdtos\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\dtos\\patientdtos\\patientresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\dtos\\patientdtos\\patientresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\models\\adultpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\models\\adultpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\models\\childpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\models\\childpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|c:\\users\\desktop\\source\\repos\\medsoftware\\medsoftware\\statuses\\patientstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA43296-8ABF-4026-9A6A-F5EEC484BEA2}|MedSoftware\\MedSoftware.csproj|solutionrelative:medsoftware\\statuses\\patientstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 190,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientPaymentsProjectionStore.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionStore.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionStore.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionStore.cs",
+              "RelativeToolTip": "MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionStore.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA8wBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:18:40.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientPaymentsProjection.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\PatientPaymentsProjection.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Projections\\Payments\\PatientPaymentsProjection.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\PatientPaymentsProjection.cs",
+              "RelativeToolTip": "MedSoftware\\Projections\\Payments\\PatientPaymentsProjection.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:00:57.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PatientPaymentsProjectionKey.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionKey.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionKey.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionKey.cs",
+              "RelativeToolTip": "MedSoftware\\Projections\\Payments\\PatientPaymentsProjectionKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:50:51.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DomainEvent.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\DomainEvent.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Projections\\Payments\\DomainEvent.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Projections\\Payments\\DomainEvent.cs",
+              "RelativeToolTip": "MedSoftware\\Projections\\Payments\\DomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:48:22.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RetryHelper.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Common\\RetryHelper.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Common\\RetryHelper.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Common\\RetryHelper.cs",
+              "RelativeToolTip": "MedSoftware\\Common\\RetryHelper.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwDkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T15:51:24.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IServices\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\IServices\\IPaymentService.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IServices\\IPaymentService.cs",
+              "RelativeToolTip": "MedSoftware\\IServices\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:13:29.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Services\\PaymentService.cs",
+              "RelativeToolTip": "MedSoftware\\Services\\PaymentService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwEgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:14:58.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Program.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Program.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Program.cs",
+              "RelativeToolTip": "MedSoftware\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAhwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "MedSoftware\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:28:41.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PatientExistsFilter.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\PatientExistsFilter.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Pipelines\\Appointments\\PatientExistsFilter.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\PatientExistsFilter.cs",
+              "RelativeToolTip": "MedSoftware\\Pipelines\\Appointments\\PatientExistsFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:41:40.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SeviceCollectionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Extension\\SeviceCollectionExtension.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Extension\\SeviceCollectionExtension.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Extension\\SeviceCollectionExtension.cs",
+              "RelativeToolTip": "MedSoftware\\Extension\\SeviceCollectionExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:20:50.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentContext.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Context\\PaymentContext.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Context\\PaymentContext.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Context\\PaymentContext.cs",
+              "RelativeToolTip": "MedSoftware\\Context\\PaymentContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:05:28.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppointmentCreatePipelineContext.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipelineContext.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipelineContext.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipelineContext.cs",
+              "RelativeToolTip": "MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipelineContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:08:12.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAppointmentCreateFilter.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\IAppointmentCreateFilter.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Pipelines\\Appointments\\IAppointmentCreateFilter.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\IAppointmentCreateFilter.cs",
+              "RelativeToolTip": "MedSoftware\\Pipelines\\Appointments\\IAppointmentCreateFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:09:00.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "MedSoftware\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:18:18.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Repositories\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Repositories\\AppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Repositories\\AppointmentRepository.cs",
+              "RelativeToolTip": "MedSoftware\\Repositories\\AppointmentRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAArwCoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Repositories\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "MedSoftware\\Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAMwEIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppointmentCreatePipeline.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipeline.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipeline.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipeline.cs",
+              "RelativeToolTip": "MedSoftware\\Pipelines\\Appointments\\AppointmentCreatePipeline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:12:24.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DateInFutureFilter.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\DateInFutureFilter.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Pipelines\\Appointments\\DateInFutureFilter.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\DateInFutureFilter.cs",
+              "RelativeToolTip": "MedSoftware\\Pipelines\\Appointments\\DateInFutureFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:22:52.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SlotConflictFilter.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\SlotConflictFilter.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Pipelines\\Appointments\\SlotConflictFilter.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Pipelines\\Appointments\\SlotConflictFilter.cs",
+              "RelativeToolTip": "MedSoftware\\Pipelines\\Appointments\\SlotConflictFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:29:10.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MedSoftwareDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Data\\MedSoftwareDbContext.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Data\\MedSoftwareDbContext.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Data\\MedSoftwareDbContext.cs",
+              "RelativeToolTip": "MedSoftware\\Data\\MedSoftwareDbContext.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:19:00.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Common\\Result.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Common\\Result.cs",
+              "RelativeToolTip": "MedSoftware\\Common\\Result.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvxoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T14:48:34.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DslProcess.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\DSLs\\DslProcess.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\DSLs\\DslProcess.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\DSLs\\DslProcess.cs",
+              "RelativeToolTip": "MedSoftware\\DSLs\\DslProcess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:13:01.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateAppointmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\AppointmentDtos\\CreateAppointmentDto.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\AppointmentDtos\\CreateAppointmentDto.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\AppointmentDtos\\CreateAppointmentDto.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\AppointmentDtos\\CreateAppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CardPaymentStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\CardPaymentStrategy.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Strategies\\CardPaymentStrategy.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\CardPaymentStrategy.cs",
+              "RelativeToolTip": "MedSoftware\\Strategies\\CardPaymentStrategy.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:44:42.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BlikPaymentStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\BlikPaymentStrategy.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Strategies\\BlikPaymentStrategy.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\BlikPaymentStrategy.cs",
+              "RelativeToolTip": "MedSoftware\\Strategies\\BlikPaymentStrategy.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:52:22.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppointmentCreateContext.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\DSLs\\AppointmentCreateContext.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\DSLs\\AppointmentCreateContext.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\DSLs\\AppointmentCreateContext.cs",
+              "RelativeToolTip": "MedSoftware\\DSLs\\AppointmentCreateContext.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:40:24.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260412193444_Payment.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Migrations\\20260412193444_Payment.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Migrations\\20260412193444_Payment.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Migrations\\20260412193444_Payment.cs",
+              "RelativeToolTip": "MedSoftware\\Migrations\\20260412193444_Payment.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAACoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:34:44.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\Payment.cs",
+              "RelativeToolTip": "MedSoftware\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:18:57.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IRepositories\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\IRepositories\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IRepositories\\IPaymentRepository.cs",
+              "RelativeToolTip": "MedSoftware\\IRepositories\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:17:39.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PaymentMappers.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Mappers\\PaymentMappers.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Mappers\\PaymentMappers.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Mappers\\PaymentMappers.cs",
+              "RelativeToolTip": "MedSoftware\\Mappers\\PaymentMappers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:27:58.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CashPaymentStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\CashPaymentStrategy.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Strategies\\CashPaymentStrategy.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\CashPaymentStrategy.cs",
+              "RelativeToolTip": "MedSoftware\\Strategies\\CashPaymentStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:30:51.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProcessPaymentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PaymentDtos\\ProcessPaymentRequest.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\PaymentDtos\\ProcessPaymentRequest.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PaymentDtos\\ProcessPaymentRequest.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\PaymentDtos\\ProcessPaymentRequest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:22:44.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PaymentStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\PaymentStrategy.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Strategies\\PaymentStrategy.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Strategies\\PaymentStrategy.cs",
+              "RelativeToolTip": "MedSoftware\\Strategies\\PaymentStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:14:53.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PaymentResult.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PaymentDtos\\PaymentResult.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\PaymentDtos\\PaymentResult.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PaymentDtos\\PaymentResult.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\PaymentDtos\\PaymentResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:22:08.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PaymentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PaymentDtos\\PaymentRequest.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\PaymentDtos\\PaymentRequest.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PaymentDtos\\PaymentRequest.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\PaymentDtos\\PaymentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:21:00.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PatientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Factories\\PatientFactory.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Factories\\PatientFactory.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Factories\\PatientFactory.cs",
+              "RelativeToolTip": "MedSoftware\\Factories\\PatientFactory.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Statuses\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Statuses\\AppointmentStatus.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Statuses\\AppointmentStatus.cs",
+              "RelativeToolTip": "MedSoftware\\Statuses\\AppointmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "MedSoftware\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAEAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "MedSoftware\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA9wD4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IRepositories\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\IRepositories\\IAppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IRepositories\\IAppointmentRepository.cs",
+              "RelativeToolTip": "MedSoftware\\IRepositories\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PatientMappers.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Mappers\\PatientMappers.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Mappers\\PatientMappers.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Mappers\\PatientMappers.cs",
+              "RelativeToolTip": "MedSoftware\\Mappers\\PatientMappers.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IServices\\IPatientService.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\IServices\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IServices\\IPatientService.cs",
+              "RelativeToolTip": "MedSoftware\\IServices\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IServices\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\IServices\\IAppointmentService.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IServices\\IAppointmentService.cs",
+              "RelativeToolTip": "MedSoftware\\IServices\\IAppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IRepositories\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\IRepositories\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\IRepositories\\IPatientRepository.cs",
+              "RelativeToolTip": "MedSoftware\\IRepositories\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AppointmentMappers.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Mappers\\AppointmentMappers.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Mappers\\AppointmentMappers.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Mappers\\AppointmentMappers.cs",
+              "RelativeToolTip": "MedSoftware\\Mappers\\AppointmentMappers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AppointmentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\AppointmentDtos\\AppointmentResponseDto.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\AppointmentDtos\\AppointmentResponseDto.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\AppointmentDtos\\AppointmentResponseDto.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\AppointmentDtos\\AppointmentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:21:28.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MedSoftware.csproj",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\MedSoftware.csproj",
+              "RelativeDocumentMoniker": "MedSoftware\\MedSoftware.csproj",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\MedSoftware.csproj",
+              "RelativeToolTip": "MedSoftware\\MedSoftware.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T19:20:51.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UpdateAppointmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\AppointmentDtos\\UpdateAppointmentDto.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\AppointmentDtos\\UpdateAppointmentDto.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\AppointmentDtos\\UpdateAppointmentDto.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\AppointmentDtos\\UpdateAppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AppointmentStatusFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Factories\\AppointmentStatusFactory.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Factories\\AppointmentStatusFactory.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Factories\\AppointmentStatusFactory.cs",
+              "RelativeToolTip": "MedSoftware\\Factories\\AppointmentStatusFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PatientStatusFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Factories\\PatientStatusFactory.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Factories\\PatientStatusFactory.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Factories\\PatientStatusFactory.cs",
+              "RelativeToolTip": "MedSoftware\\Factories\\PatientStatusFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreatePatientDto.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PatientDtos\\CreatePatientDto.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\PatientDtos\\CreatePatientDto.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PatientDtos\\CreatePatientDto.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\PatientDtos\\CreatePatientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "PatientResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PatientDtos\\PatientResponseDto.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Dtos\\PatientDtos\\PatientResponseDto.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Dtos\\PatientDtos\\PatientResponseDto.cs",
+              "RelativeToolTip": "MedSoftware\\Dtos\\PatientDtos\\PatientResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AdultPatient.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\AdultPatient.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Models\\AdultPatient.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\AdultPatient.cs",
+              "RelativeToolTip": "MedSoftware\\Models\\AdultPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ChildPatient.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\ChildPatient.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Models\\ChildPatient.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\ChildPatient.cs",
+              "RelativeToolTip": "MedSoftware\\Models\\ChildPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Models\\Patient.cs",
+              "RelativeToolTip": "MedSoftware\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PatientStatus.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Statuses\\PatientStatus.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Statuses\\PatientStatus.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Statuses\\PatientStatus.cs",
+              "RelativeToolTip": "MedSoftware\\Statuses\\PatientStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.925Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "a920ca11-6d17-40be-b271-b19a565a88fa",
+        "Display": 1,
+        "X": 491,
+        "Y": 163,
+        "Width": 1146,
+        "Height": 787,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "MedSoftware\\Services\\PatientService.cs",
+              "ToolTip": "C:\\Users\\DESKTOP\\source\\repos\\MedSoftware\\MedSoftware\\Services\\PatientService.cs",
+              "RelativeToolTip": "MedSoftware\\Services\\PatientService.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAQwIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:20:51.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

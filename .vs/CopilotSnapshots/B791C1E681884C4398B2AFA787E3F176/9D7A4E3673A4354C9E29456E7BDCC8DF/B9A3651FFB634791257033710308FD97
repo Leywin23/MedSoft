@@ -1,0 +1,84 @@
+﻿using MedSoftware.Data;
+using MedSoftware.Dtos.PatientDtos;
+using MedSoftware.Factories;
+using MedSoftware.IRepositories;
+using MedSoftware.Models;
+using Microsoft.EntityFrameworkCore;
+
+namespace MedSoftware.Repositories
+{
+    public class PatientRepository : IPatientRepository
+    {
+        private readonly MedSoftwareDbContext _context;
+
+        public PatientRepository(MedSoftwareDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<IEnumerable<Patient>> GetAllAsync()
+        {
+            var patients = await _context.Patients.ToListAsync();
+
+            foreach (var patient in patients)
+            {
+                var statusString = _context.Entry(patient).Property<string>("StatusString").CurrentValue;
+                patient.Status = PatientStatusFactory.CreatePatientStatus(statusString ?? "Pending");
+            }
+
+            return patients;
+        }
+
+        public async Task<Patient?> GetPatientAsync(Guid id)
+        {
+            var patient = await _context.Patients.FindAsync(id);
+
+            if (patient != null)
+            {
+                var statusString = _context.Entry(patient).Property<string>("StatusString").CurrentValue;
+                patient.Status = PatientStatusFactory.CreatePatientStatus(statusString ?? "Pending");
+            }
+
+            return patient;
+        }
+
+        public async Task<Patient> AddPatientAsync(Patient patient)
+        {
+            _context.Patients.Add(patient);
+            await _context.SaveChangesAsync();
+            return patient;
+        }
+
+        public async Task<Patient?> UpdatePatientAsync(Guid id, UpdatePatientDto dto)
+        {
+            var patient = await GetPatientAsync(id);
+            if (patient == null)
+                return null;
+
+            if (dto.FirstName != null)
+                patient.FirstName = dto.FirstName;
+
+            if (dto.LastName != null)
+                patient.LastName = dto.LastName;
+
+            if (dto.Pesel != null)
+                patient.Pesel = dto.Pesel;
+
+            if (dto.DateOfBirth.HasValue)
+                patient.DateOfBirth = dto.DateOfBirth.Value;
+
+            await _context.SaveChangesAsync();
+            return patient;
+        }
+
+        public async Task DeletePatientAsync(Guid id)
+        {
+            var patient = await _context.Patients.FindAsync(id);
+            if (patient != null)
+            {
+                _context.Patients.Remove(patient);
+                await _context.SaveChangesAsync();
+            }
+        }
+    }
+}

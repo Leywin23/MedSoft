@@ -1,0 +1,53 @@
+﻿using MedSoftware.Common;
+using MedSoftware.IServices;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace MedSoftware.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class PatientController : ControllerBase
+    {
+        private readonly IPatientService _patientService;
+        public PatientController(IPatientService patientService)
+        {
+            _patientService = patientService;
+        }
+
+        [HttpGet]
+        public Result<IActionResult> GetAll()
+        {
+            var patients = _patientService.GetAll();
+            return Result<IActionResult>.Success(Ok(patients));
+        }
+
+        [HttpGet("{id}")]
+        public Result<IActionResult> GetPatient(Guid id)
+        {
+            var patient = _patientService.GetPatient(id);
+            return Result<IActionResult>.Success(Ok(patient));
+        }
+
+        [HttpPost]
+        public Task<IActionResult> CreatePatient([FromBody] Dtos.PatientDtos.CreatePatientDto dto)
+        {
+            var patient = _patientService.CreatePatient(dto);
+            return Task.FromResult<IActionResult>(CreatedAtAction(nameof(GetPatient), new { id = patient.Id }, patient));
+        }
+
+        [HttpDelete("{id}")]
+        public Task<IActionResult> DeletePatient(Guid id)
+        {
+            _patientService.DeletePatient(id);
+            return Task.FromResult<IActionResult>(NoContent());
+        }
+
+        [HttpPut("{id}")]
+        public Task<IActionResult> UpdatePatient(Guid id, [FromBody] Dtos.PatientDtos.UpdatePatientDto dto)
+        {
+            var patient = _patientService.UpdatePatient(id, dto);
+            return Task.FromResult<IActionResult>(Ok(patient));
+        }
+    }
+}
